@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Synchronize multichannel outreach across email, LinkedIn, and phone directly into your CRM with zero duplicate records or manual logging.">
+    <meta name="keywords" content="Omnichannel CRM Outreach Sync, B2B automation, enterprise AI agents, CRM integration, workflow orchestration, sales automation">
+    <title>B2B Omnichannel Outreach & CRM Bidirectional Sync</title>
+    <link rel="canonical" href="https://adorisedigital.github.io/adorise-seo-day1/cluster57/b2b-omnichannel-outreach-crm-sync.html">
+    <meta property="og:title" content="B2B Omnichannel Outreach & CRM Bidirectional Sync">
+    <meta property="og:description" content="Synchronize multichannel outreach across email, LinkedIn, and phone directly into your CRM with zero duplicate records or manual logging.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://adorisedigital.github.io/adorise-seo-day1/cluster57/b2b-omnichannel-outreach-crm-sync.html">
+    <meta property="og:site_name" content="Adorise Digital">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="B2B Omnichannel Outreach & CRM Bidirectional Sync">
+    <meta name="twitter:description" content="Synchronize multichannel outreach across email, LinkedIn, and phone directly into your CRM with zero duplicate records or manual logging.">
+    <meta name="google-site-verification" content="dN7gXILcjahIKEVA-vzu-5bzGmnBvgmDYmlx1rxx0-8" />
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 24px;
+            line-height: 1.75;
+            color: #1e293b;
+            background-color: #ffffff;
+        }
+        header {
+            margin-bottom: 2.5rem;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 1.5rem;
+        }
+        h1 {
+            font-size: 2.3rem;
+            color: #0f172a;
+            line-height: 1.25;
+            margin-bottom: 0.75rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+        .subtitle {
+            font-size: 1.15rem;
+            color: #475569;
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+        .meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            color: #64748b;
+            font-size: 0.9rem;
+            align-items: center;
+        }
+        .meta-bar a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        h2 {
+            font-size: 1.65rem;
+            color: #0f172a;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid #2563eb;
+            padding-left: 12px;
+            font-weight: 700;
+        }
+        h3 {
+            font-size: 1.25rem;
+            color: #1e293b;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        p {
+            margin-bottom: 1.25rem;
+            font-size: 1.05rem;
+        }
+        a {
+            color: #2563eb;
+            text-decoration: underline;
+        }
+        a:hover {
+            color: #1d4ed8;
+        }
+        .toc {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+        .toc h3 {
+            margin-top: 0;
+            color: #0f172a;
+        }
+        .toc ul {
+            list-style: none;
+            padding-left: 0;
+            margin: 0;
+        }
+        .toc li {
+            margin: 0.6rem 0;
+        }
+        .toc a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .toc a:hover {
+            text-decoration: underline;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin: 2rem 0;
+        }
+        .stat-card {
+            background: #f1f5f9;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 2.4rem;
+            font-weight: 800;
+            color: #2563eb;
+            line-height: 1.1;
+        }
+        .stat-label {
+            color: #475569;
+            margin-top: 0.5rem;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+        .step-card {
+            display: flex;
+            gap: 16px;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 1.25rem;
+            margin-bottom: 1rem;
+            align-items: flex-start;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+        .step-num {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #2563eb;
+            background: #eff6ff;
+            border-radius: 8px;
+            padding: 8px 14px;
+            min-width: 44px;
+            text-align: center;
+        }
+        .step-content h3 {
+            margin-top: 0;
+            margin-bottom: 0.4rem;
+        }
+        .step-content p {
+            margin-bottom: 0;
+            color: #334155;
+        }
+        .code-container {
+            background: #0f172a;
+            color: #e2e8f0;
+            padding: 1.5rem;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin: 1.5rem 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            font-size: 0.95rem;
+        }
+        th, td {
+            padding: 12px 16px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        th {
+            background: #f8fafc;
+            color: #0f172a;
+            font-weight: 600;
+            border-top: 1px solid #e2e8f0;
+        }
+        tr:hover {
+            background-color: #f8fafc;
+        }
+        .case-study {
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-left: 6px solid #2563eb;
+            border-radius: 8px;
+            padding: 1.75rem;
+            margin: 2rem 0;
+        }
+        .case-study h3 {
+            margin-top: 0;
+            color: #0f172a;
+        }
+        .case-study p {
+            margin-bottom: 0.75rem;
+        }
+        .faq-item {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 1.25rem;
+            margin-bottom: 1rem;
+        }
+        .faq-item h3 {
+            margin-top: 0;
+            color: #0f172a;
+        }
+        .faq-item p {
+            margin-bottom: 0;
+            color: #334155;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 2.5rem;
+            border-radius: 12px;
+            margin: 3rem 0;
+            text-align: center;
+        }
+        .cta-box h2 {
+            color: #ffffff;
+            border-left: none;
+            padding-left: 0;
+            margin-top: 0;
+            font-size: 1.8rem;
+        }
+        .cta-box p {
+            color: #cbd5e1;
+            font-size: 1.1rem;
+            max-width: 650px;
+            margin: 0 auto 1.5rem auto;
+        }
+        .cta-btn {
+            background: #2563eb;
+            color: #ffffff !important;
+            padding: 1rem 2.25rem;
+            border-radius: 8px;
+            font-weight: 700;
+            display: inline-block;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: background 0.2s ease;
+        }
+        .cta-btn:hover {
+            background: #1d4ed8;
+            text-decoration: none;
+        }
+        .internal-link {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        .internal-link:hover {
+            text-decoration: underline;
+        }
+        footer {
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid #e2e8f0;
+            color: #64748b;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+        footer a {
+            color: #475569;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TechArticle",
+          "@id": "https://adorisedigital.github.io/adorise-seo-day1/cluster57/b2b-omnichannel-outreach-crm-sync.html#article",
+          "headline": "B2B Omnichannel Outreach & CRM Bidirectional Sync",
+          "description": "Synchronize multichannel outreach across email, LinkedIn, and phone directly into your CRM with zero duplicate records or manual logging.",
+          "author": {
+            "@type": "Person",
+            "name": "Sanjay Shharma",
+            "url": "https://www.linkedin.com/in/sanjay-shharma"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Adorise Digital",
+            "url": "https://adorisedigital.com"
+          },
+          "datePublished": "2026-11-20",
+          "dateModified": "2026-11-20",
+          "mainEntityOfPage": "https://adorisedigital.github.io/adorise-seo-day1/cluster57/b2b-omnichannel-outreach-crm-sync.html"
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://adorisedigital.github.io/adorise-seo-day1/cluster57/b2b-omnichannel-outreach-crm-sync.html#faq",
+          "mainEntity": [
+            {
+          "@type": "Question",
+          "name": "Does the system support LinkedIn account management without risking profile bans?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our connectors utilize human-mimicking API intervals, randomized delays, and browser-safe actions that comply fully with LinkedIn safety limits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the agent handle out-of-office autoreplies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The agent reads the autoreply text, extracts the return date and any alternative referral contacts, pauses current sequences, and schedules outreach for the day of return."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we sync outreach data into custom CRM objects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our bidirectional sync engine can write to custom objects, opportunity stages, and lead score properties in Salesforce, HubSpot, and GoHighLevel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if a prospect replies 'Not interested'?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The system instantly tags the contact as 'Unqualified/Opt-out', removes them from all active sequences across all channels, and logs the suppression in the CRM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are inbound replies routed to the correct sales rep?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When a positive reply arrives, the agent notifies the assigned rep via Slack and email with a proposed response draft and meeting booking link."
+          }
+        }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <article>
+        <header>
+            <h1>B2B Omnichannel Outreach & Bidirectional CRM Synchronization</h1>
+            <p class="subtitle">Unify sales prospecting across email, LinkedIn, and phone channels with automated activity logging, sentiment categorization, and real-time CRM state syncing.</p>
+            <div class="meta-bar">
+                <span>Published: November 2026</span>
+                <span>&bull;</span>
+                <span>By Sanjay Shharma</span>
+                <span>&bull;</span>
+                <span>Enterprise Architecture</span>
+                <span>&bull;</span>
+                <a href="../index.html">&larr; Back to Adorise SEO Hub</a>
+            </div>
+        </header>
+
+        <nav class="toc">
+            <h3>Table of Contents</h3>
+            <ul>
+                <li><a href="#market-reality">1. Executive Overview & Market Reality</a></li>
+                <li><a href="#architecture">2. Autonomous Operational Architecture</a></li>
+                <li><a href="#technical-spec">3. Technical Specification & Implementation Schema</a></li>
+                <li><a href="#comparative-analysis">4. Enterprise Comparative Analysis</a></li>
+                <li><a href="#implementation-roadmap">5. Phased Implementation Roadmap</a></li>
+                <li><a href="#case-study">6. Enterprise Case Study & Production Metrics</a></li>
+                <li><a href="#faq">7. Frequently Asked Questions</a></li>
+                <li><a href="#consultation">8. Schedule an Architecture Consultation</a></li>
+            </ul>
+        </nav>
+
+        <section id="market-reality">
+            <h2>The Chaos of Disconnected Multichannel Sales Prospecting</h2>
+            <p>Modern B2B sales development requires touching prospects across multiple channels—personalized email sequences, LinkedIn connection messages, InMails, and targeted phone outreach. However, when sales tools operate in silos, disastrous missteps occur: prospects receive aggressive automated emails hours after declining a call on LinkedIn, or multiple reps pitch the same executive simultaneously.</p>
+            <div class="stats-grid">
+                <div class="stat-card">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Accurate multichannel activity logging</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">Zero</div>
+                <div class="stat-label">Colliding outreach messages to the same contact</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">5.2 hrs</div>
+                <div class="stat-label">Saved per SDR per week on manual CRM entry</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">28%</div>
+                <div class="stat-label">Increase in booked meetings via synchronized follow-up</div>
+            </div>
+            </div>
+            <p>Autonomous omnichannel synchronization creates a single, coherent nervous system across all outbound sales touchpoints. By centralizing communication streams into a unified state machine, autonomous agents monitor prospect interactions across all channels in real time. When a prospect replies positively on LinkedIn, email sequences halt automatically, CRM activity histories update instantly, and an AE call task is generated with context.</p>
+        </section>
+
+        <section id="architecture">
+            <h2>Unified Omnichannel Coordination Architecture</h2>
+            <p>The outreach synchronization engine maintains a real-time global state for every target account and contact across all sales tools:</p>
+            <div class="step-card">
+                <div class="step-num">01</div>
+                <div class="step-content">
+                    <h3>Multi-Channel Event Listener</h3>
+                    <p>Monitors outbound emails, LinkedIn messages, SMS threads, and call recordings across all rep accounts.</p>
+                </div>
+            </div>
+            <div class="step-card">
+                <div class="step-num">02</div>
+                <div class="step-content">
+                    <h3>Autonomous Sentiment Classification</h3>
+                    <p>Analyzes replies using semantic models to categorize intent (e.g. Positive Interest, Objection, Out of Office, Not Interested).</p>
+                </div>
+            </div>
+            <div class="step-card">
+                <div class="step-num">03</div>
+                <div class="step-content">
+                    <h3>Cross-Channel Sequence Orchestrator</h3>
+                    <p>Dynamically pauses, advances, or branches multichannel sequences across all platforms based on real-time prospect responses.</p>
+                </div>
+            </div>
+            <div class="step-card">
+                <div class="step-num">04</div>
+                <div class="step-content">
+                    <h3>Bidirectional CRM Sync Engine</h3>
+                    <p>Logs consolidated activity records, notes, and sentiment tags to Salesforce/HubSpot/GoHighLevel without duplicate records.</p>
+                </div>
+            </div>
+            <div class="step-card">
+                <div class="step-num">05</div>
+                <div class="step-content">
+                    <h3>Smart Out-of-Office Rescheduling</h3>
+                    <p>Automatically extracts return dates from out-of-office autoresponders and reschedules follow-ups for the exact day the buyer returns.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="technical-spec">
+            <h2>Cross-Channel Event & Collision Guard Specification</h2>
+            <p>Below is a production-grade configuration specification detailing the autonomous rule definitions, trigger gates, and payload schema for this implementation:</p>
+            <pre class="code-container"><code>{
+  "coordination_bus": "enterprise_sales_sync",
+  "collision_rules": {
+    "account_level_lock": "single_rep_active_sequence",
+    "on_positive_channel_reply": {
+      "pause_all_active_channels": ["email_sequence", "linkedin_cadence", "cold_dialer"],
+      "update_crm_lead_stage": "warm_conversation_in_progress",
+      "dispatch_instant_slack_alert": true
+    },
+    "on_out_of_office_detection": {
+      "extract_calendar_return_date": true,
+      "reschedule_next_touchpoint_days_after_return": 1
+    }
+  }
+}</code></pre>
+        </section>
+
+        <section id="comparative-analysis">
+            <h2>Comparative Analysis: Legacy Systems vs. Autonomous AI</h2>
+            <p>Evaluating the technical, operational, and financial impact of transitioning from manual or rules-based workflows to autonomous AI orchestration:</p>
+            <div style="overflow-x: auto;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Outreach Dimension</th><th>Fragmented Point Solutions</th><th>Basic Sequence Tools</th><th>Autonomous Omnichannel Sync</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>LinkedIn & Email Sync</td><td>Zero sync; completely separate tools</td><td>Manual CSV export/import</td><td>Real-time state synchronization; action in one pauses the other</td></tr>
+                <tr><td>Activity Logging</td><td>Reps manually log 30% of calls/emails</td><td>Partial BCC logging that breaks</td><td>100% automated, structured logging with sentiment categorization</td></tr>
+                <tr><td>Out of Office Handling</td><td>Ignored; emails keep firing blindly</td><td>Generic pause button</td><td>Autonomous extraction of return dates and smart rescheduling</td></tr>
+                <tr><td>Duplicate Contact Control</td><td>Frequent duplicate creation in CRM</td><td>Basic email matching only</td><td>Fuzzy entity resolution across phone numbers, LinkedIn URLs & domains</td></tr>
+                <tr><td>Handoff to Account Exec</td><td>Copy-pasting conversation threads</td><td>Manual task assignment</td><td>Automated AE notification with synthesized prospect interest summary</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="implementation-roadmap">
+            <h2>Phased Implementation Roadmap (30-Day Deployment)</h2>
+            <p>Our battle-tested enterprise rollout framework minimizes risk while delivering measurable operational impact within the first month:</p>
+            <ol>
+                <li>
+                    <strong>Phase 1: Audit Existing Outbound Tech Stack</strong>
+                    <p>Map all active prospecting tools (Smartlead, Instantly, Salesloft, Outreach, Heyreach) and their CRM integrations.</p>
+                </li>
+                <li>
+                    <strong>Phase 2: Configure Unified Webhook Gateway</strong>
+                    <p>Connect outreach platform webhooks to Adorise Digital's central synchronization middleware.</p>
+                </li>
+                <li>
+                    <strong>Phase 3: Establish Global Collision Rules</strong>
+                    <p>Define non-negotiable domain-level and contact-level collision rules to prevent overlapping rep sequences.</p>
+                </li>
+                <li>
+                    <strong>Phase 4: Deploy Autonomous Reply Triage</strong>
+                    <p>Activate semantic classification models to instantly parse replies and route warm opportunities to AE calendars.</p>
+                </li>
+                <li>
+                    <strong>Phase 5: Run Team-Wide Sync Pilot</strong>
+                    <p>Test synchronization across 5 SDRs to verify bidirectional CRM updates, task generation, and zero data leakage.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section id="case-study">
+            <h2>Production Benchmark Case Study</h2>
+            <div class="case-study">
+                <h3>Enterprise B2B Agency Scales to 80 Qualified Meetings/Month</h3>
+                <p><strong>Organization Profile:</strong> ScaleApex B2B Growth Partners</p>
+                <p><strong>Operational Challenge:</strong> ScaleApex managed outbound campaigns across 12 client domains with constant CRM logging failures and embarrassing email collisions.</p>
+                <p><strong>Agentic Solution Architecture:</strong> Deployed Adorise Digital's omnichannel outreach synchronization engine integrated with GoHighLevel and HubSpot.</p>
+                <p><strong>Quantified Outcomes:</strong> Eliminated message collisions 100%, saved 24 hours of SDR admin time weekly, and increased client booked meeting volume by 46%.</p>
+            </div>
+        </section>
+
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-item">
+                <h3>Does the system support LinkedIn account management without risking profile bans?</h3>
+                <p>Yes. Our connectors utilize human-mimicking API intervals, randomized delays, and browser-safe actions that comply fully with LinkedIn safety limits.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How does the agent handle out-of-office autoreplies?</h3>
+                <p>The agent reads the autoreply text, extracts the return date and any alternative referral contacts, pauses current sequences, and schedules outreach for the day of return.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Can we sync outreach data into custom CRM objects?</h3>
+                <p>Yes. Our bidirectional sync engine can write to custom objects, opportunity stages, and lead score properties in Salesforce, HubSpot, and GoHighLevel.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What happens if a prospect replies 'Not interested'?</h3>
+                <p>The system instantly tags the contact as 'Unqualified/Opt-out', removes them from all active sequences across all channels, and logs the suppression in the CRM.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How are inbound replies routed to the correct sales rep?</h3>
+                <p>When a positive reply arrives, the agent notifies the assigned rep via Slack and email with a proposed response draft and meeting booking link.</p>
+            </div>
+        </section>
+
+        <section id="related-topics" style="margin-top: 3rem;">
+            <h2>Related Enterprise Architecture Guides</h2>
+            <ul>
+                <li><a href="crm-integration-autonomous-data-enrichment.html" class="internal-link">CRM Integration & Data Enrichment &rarr;</a></li>
+                <li><a href="b2b-inbound-lead-qualification-routing.html" class="internal-link">Inbound Lead Qualification & Routing &rarr;</a></li>
+                <li><a href="b2b-autonomous-sales-pipeline-automation.html" class="internal-link">B2B Sales Pipeline AI Automation &rarr;</a></li>
+                <li><a href="../cluster56/lead-generation-ai-intent-signal-detection.html" class="internal-link">Lead Generation AI Intent Signal Detection (Cluster 56) &rarr;</a></li>
+                <li><a href="../cluster43/ai-workflow-automation-implementation-guide.html" class="internal-link">AI Workflow Automation Implementation Guide (Cluster 43) &rarr;</a></li>
+            </ul>
+        </section>
+
+        <div id="consultation" class="cta-box">
+            <h2>Ready to Automate Your Enterprise Workflows?</h2>
+            <p>Speak directly with our technical execution team. We design, audit, and deploy custom autonomous multi-agent architectures that integrate seamlessly with your existing enterprise stack.</p>
+            <a href="https://ghlbooking.adorisedigital.com/ai-services-page" class="cta-btn">Book an AI Automation Consultative Session &rarr;</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Adorise Digital &bull; Founded by <a href="https://www.linkedin.com/in/sanjay-shharma" target="_blank" rel="noopener">Sanjay Shharma</a> &bull; <a href="https://www.linkedin.com/company/adorise-ai-business-automation" target="_blank" rel="noopener">Company LinkedIn</a> &bull; <a href="https://www.trustpilot.com/review/adorisedigital.com" target="_blank" rel="noopener">Trustpilot Reviews</a> &bull; <a href="https://ghlbooking.adorisedigital.com/ai-services-page">Consultative Booking</a></p>
+        </footer>
+    </article>
+</body>
+</html>
