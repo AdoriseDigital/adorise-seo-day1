@@ -39,11 +39,6 @@
     .cyan-gradient { background: linear-gradient(135deg, #38BDF8 0%, #06B6D4 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     .glow-gold { box-shadow: 0 0 45px -10px rgba(212, 175, 55, 0.22); }
     .glow-cyan { box-shadow: 0 0 45px -10px rgba(6, 182, 212, 0.22); }
-    .pulse-bar { animation: soundwave 1.1s infinite ease-in-out alternate; }
-    @keyframes soundwave {
-      0% { height: 6px; }
-      100% { height: 36px; }
-    }
   </style>
 </head>
 <body class="font-sans antialiased selection:bg-brand-gold selection:text-black">
@@ -59,11 +54,11 @@
         </div>
       </div>
       <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#video-demo" class="hover:text-white transition">Video Demo</a>
         <a href="#features" class="hover:text-white transition">Capabilities</a>
         <a href="#recordings" class="hover:text-white transition">Audio Demos</a>
-        <a href="#usecases" class="hover:text-white transition">Use Cases</a>
-        <a href="#testimonials" class="hover:text-white transition">Testimonials</a>
         <a href="#pricing" class="hover:text-white transition">Pricing Plans</a>
+        <a href="#topups" class="hover:text-white transition">Top-Ups</a>
       </div>
       <div class="flex items-center gap-4">
         <a href="https://wa.me/19175904514" target="_blank" class="hidden sm:inline-flex items-center gap-2 text-xs font-semibold px-4 py-2.5 rounded-lg border border-slate-700 hover:border-slate-500 text-slate-300 hover:text-white transition">
@@ -77,7 +72,7 @@
   </header>
 
   <!-- Hero Section -->
-  <section class="relative pt-20 pb-28 overflow-hidden">
+  <section class="relative pt-20 pb-20 overflow-hidden">
     <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-amber-500/10 via-transparent to-transparent pointer-events-none"></div>
     <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
       
@@ -120,25 +115,46 @@
         <a href="https://ghlbooking.adorisedigital.com/ai-services-page" class="w-full sm:w-auto px-8 py-4 rounded-xl text-base font-bold bg-gradient-to-r from-yellow-500 to-amber-600 hover:from-yellow-400 hover:to-amber-500 text-black shadow-xl shadow-amber-500/20 transition transform hover:-translate-y-0.5 text-center">
           Schedule Your 1-on-1 Live Strategy Demo
         </a>
-        <a href="#recordings" class="w-full sm:w-auto px-8 py-4 rounded-xl text-base font-semibold border border-slate-700 hover:border-slate-500 text-white hover:bg-slate-800/50 transition text-center">
-          Listen to Audio Recordings
+        <a href="#video-demo" class="w-full sm:w-auto px-8 py-4 rounded-xl text-base font-semibold border border-slate-700 hover:border-slate-500 text-white hover:bg-slate-800/50 transition text-center">
+          Watch 4.5-Min Video Walkthrough
         </a>
       </div>
+    </div>
+  </section>
 
-      <!-- Reassurance -->
-      <p class="mt-4 text-xs font-mono text-slate-500">
-        *Experience your custom-scripted AI Voice Assistant live on speakerphone during your scheduled video session.
-      </p>
+  <!-- Video Walkthrough Section (Vimeo Embed) -->
+  <section id="video-demo" class="py-20 bg-brand-surface/50 border-y border-brand-border">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 text-xs font-mono font-semibold mb-3">
+          🎬 FEATURED VIDEO DEMONSTRATION
+        </div>
+        <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">See The Inbound Voice AI In Action</h2>
+        <p class="mt-4 text-slate-400 text-base">Watch this full video walkthrough demonstrating live conversational phone intake, human-like voice inflection, and real-time calendar appointment booking.</p>
+      </div>
+
+      <!-- Video Wrapper with Aspect Ratio -->
+      <div class="relative rounded-2xl overflow-hidden border border-brand-border shadow-2xl glow-cyan bg-brand-card">
+        <div style="padding:56.25% 0 0 0;position:relative;">
+          <iframe src="https://player.vimeo.com/video/1040917253?badge=0&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Inbound Voice AI Receptionist Demo"></iframe>
+        </div>
+        <script src="https://player.vimeo.com/api/player.js"></script>
+      </div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between text-xs font-mono text-slate-400 px-2">
+        <div>Video Length: ~4:50 mins • Real-Time HighLevel Calendar Integration</div>
+        <a href="https://ghlbooking.adorisedigital.com/ai-services-page" class="text-brand-gold hover:underline font-bold">Book a personalized speakerphone demo for your business →</a>
+      </div>
     </div>
   </section>
 
   <!-- Audio Recordings Showcase -->
-  <section id="recordings" class="py-24 bg-brand-surface/40 border-y border-brand-border">
+  <section id="recordings" class="py-24">
     <div class="max-w-6xl mx-auto px-6">
       <div class="text-center max-w-3xl mx-auto mb-16">
-        <h2 class="text-xs uppercase font-mono tracking-widest text-brand-gold font-bold mb-3">Live Call Audio Demos</h2>
-        <h3 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Hear How Natural & Human-Like It Sounds</h3>
-        <p class="mt-4 text-slate-400 text-base">Listen to real sample recordings across high-ticket industries. Zero robotic pauses, natural voice inflection, and intelligent conversational understanding.</p>
+        <h2 class="text-xs uppercase font-mono tracking-widest text-brand-gold font-bold mb-3">Sample Audio Archives</h2>
+        <h3 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Hear Sample Phone Scenarios</h3>
+        <p class="mt-4 text-slate-400 text-base">Listen to sample recorded calls across various industries. Natural voice inflection, intelligent understanding, and human screening.</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -151,11 +167,10 @@
               <span class="text-xs font-mono text-slate-400">1:48 Duration</span>
             </div>
             <h4 class="text-xl font-bold text-white mb-2">Contractor & Trades Intake</h4>
-            <p class="text-sm text-slate-400 mb-6">Customer calls at 11:30 PM with an urgent storm leak. The AI assistant calms the caller, captures the exact address, evaluates urgency, and books an emergency inspection on the owner's calendar.</p>
+            <p class="text-sm text-slate-400 mb-6">Customer calls at 11:30 PM with an urgent storm leak. The AI assistant calms the caller, captures the address, evaluates urgency, and books an emergency inspection on the owner's calendar.</p>
             
-            <!-- Audio Visualizer UI -->
             <div class="p-4 rounded-xl bg-brand-dark/90 border border-slate-800 flex items-center justify-between gap-4 mb-4">
-              <button onclick="alert('Sample audio playback will launch. Schedule a 15-min call to hear your business script live!')" class="w-12 h-12 rounded-full bg-gradient-to-r from-yellow-500 to-amber-600 text-black flex items-center justify-center font-bold text-lg hover:scale-105 transition shadow-lg shadow-amber-500/20">▶</button>
+              <button onclick="alert('Watch the full walkthrough video above, or schedule a 15-min call to hear your business script live on speakerphone!')" class="w-12 h-12 rounded-full bg-gradient-to-r from-yellow-500 to-amber-600 text-black flex items-center justify-center font-bold text-lg hover:scale-105 transition shadow-lg shadow-amber-500/20">▶</button>
               <div class="flex-1 flex items-center gap-1 h-8">
                 <div class="w-1 bg-brand-gold rounded-full h-3"></div>
                 <div class="w-1 bg-brand-gold rounded-full h-6"></div>
@@ -164,10 +179,8 @@
                 <div class="w-1 bg-yellow-300 rounded-full h-7"></div>
                 <div class="w-1 bg-yellow-300 rounded-full h-5"></div>
                 <div class="w-1 bg-slate-600 rounded-full h-2"></div>
-                <div class="w-1 bg-slate-600 rounded-full h-2"></div>
-                <div class="w-1 bg-slate-600 rounded-full h-2"></div>
               </div>
-              <span class="text-xs font-mono text-slate-400">Sample #1</span>
+              <span class="text-xs font-mono text-slate-400">Audio #1</span>
             </div>
           </div>
           <div class="text-xs text-slate-400 font-mono">
@@ -185,9 +198,8 @@
             <h4 class="text-xl font-bold text-white mb-2">&lt; 30-Second Web Form Callback</h4>
             <p class="text-sm text-slate-400 mb-6">A prospect submits an inquiry form on Facebook Ads. The AI assistant calls their phone within 22 seconds, qualifies their budget, answers technical questions, and books a Zoom demo.</p>
             
-            <!-- Audio Visualizer UI -->
             <div class="p-4 rounded-xl bg-brand-dark/90 border border-slate-800 flex items-center justify-between gap-4 mb-4">
-              <button onclick="alert('Sample audio playback will launch. Schedule a 15-min call to hear your business script live!')" class="w-12 h-12 rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 text-black flex items-center justify-center font-bold text-lg hover:scale-105 transition shadow-lg shadow-cyan-500/20">▶</button>
+              <button onclick="alert('Watch the full walkthrough video above, or schedule a 15-min call to hear your business script live on speakerphone!')" class="w-12 h-12 rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 text-black flex items-center justify-center font-bold text-lg hover:scale-105 transition shadow-lg shadow-cyan-500/20">▶</button>
               <div class="flex-1 flex items-center gap-1 h-8">
                 <div class="w-1 bg-cyan-400 rounded-full h-4"></div>
                 <div class="w-1 bg-cyan-400 rounded-full h-8"></div>
@@ -195,9 +207,8 @@
                 <div class="w-1 bg-blue-400 rounded-full h-5"></div>
                 <div class="w-1 bg-blue-400 rounded-full h-7"></div>
                 <div class="w-1 bg-slate-600 rounded-full h-2"></div>
-                <div class="w-1 bg-slate-600 rounded-full h-2"></div>
               </div>
-              <span class="text-xs font-mono text-slate-400">Sample #2</span>
+              <span class="text-xs font-mono text-slate-400">Audio #2</span>
             </div>
           </div>
           <div class="text-xs text-slate-400 font-mono">
@@ -215,18 +226,16 @@
             <h4 class="text-xl font-bold text-white mb-2">Screening & Human Call Transfer</h4>
             <p class="text-sm text-slate-400 mb-6">Caller asks complex billing questions. The AI answers basic policy FAQs, takes down account credentials, places caller on brief hold, and transfers to a live manager with a full audio briefing.</p>
             
-            <!-- Audio Visualizer UI -->
             <div class="p-4 rounded-xl bg-brand-dark/90 border border-slate-800 flex items-center justify-between gap-4 mb-4">
-              <button onclick="alert('Sample audio playback will launch. Schedule a 15-min call to hear your business script live!')" class="w-12 h-12 rounded-full bg-gradient-to-r from-emerald-400 to-teal-500 text-black flex items-center justify-center font-bold text-lg hover:scale-105 transition shadow-lg shadow-emerald-500/20">▶</button>
+              <button onclick="alert('Watch the full walkthrough video above, or schedule a 15-min call to hear your business script live on speakerphone!')" class="w-12 h-12 rounded-full bg-gradient-to-r from-emerald-400 to-teal-500 text-black flex items-center justify-center font-bold text-lg hover:scale-105 transition shadow-lg shadow-emerald-500/20">▶</button>
               <div class="flex-1 flex items-center gap-1 h-8">
                 <div class="w-1 bg-emerald-400 rounded-full h-5"></div>
                 <div class="w-1 bg-emerald-400 rounded-full h-7"></div>
                 <div class="w-1 bg-emerald-300 rounded-full h-4"></div>
                 <div class="w-1 bg-teal-400 rounded-full h-8"></div>
                 <div class="w-1 bg-slate-600 rounded-full h-2"></div>
-                <div class="w-1 bg-slate-600 rounded-full h-2"></div>
               </div>
-              <span class="text-xs font-mono text-slate-400">Sample #3</span>
+              <span class="text-xs font-mono text-slate-400">Audio #3</span>
             </div>
           </div>
           <div class="text-xs text-slate-400 font-mono">
@@ -249,7 +258,7 @@
   </section>
 
   <!-- Core Features Grid -->
-  <section id="features" class="py-24">
+  <section id="features" class="py-24 bg-brand-surface/40 border-t border-brand-border">
     <div class="max-w-7xl mx-auto px-6">
       <div class="text-center max-w-3xl mx-auto mb-20">
         <h2 class="text-xs uppercase font-mono tracking-widest text-brand-gold font-bold mb-3">Enterprise Core Features</h2>
@@ -270,7 +279,7 @@
         <div class="p-8 rounded-2xl bg-brand-surface/60 border border-brand-border">
           <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 flex items-center justify-center text-2xl mb-6">⚡</div>
           <h4 class="text-xl font-bold text-white mb-2">15+ Concurrent Conversations</h4>
-          <p class="text-sm text-slate-400 leading-relaxed">During busy marketing surges or storm emergencies, the assistant speaks with 15+ different callers at the exact same second. Zero busy signals, zero hold queues.</p>
+          <p class="text-sm text-slate-400 leading-relaxed">During marketing surges or storm emergencies, the assistant speaks with 15+ different callers at the exact same second. Zero busy signals, zero hold queues.</p>
         </div>
 
         <!-- 3: 45 Languages -->
@@ -298,7 +307,7 @@
         <div class="p-8 rounded-2xl bg-brand-surface/60 border border-brand-border">
           <div class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/20 text-blue-400 flex items-center justify-center text-2xl mb-6">🛡️</div>
           <h4 class="text-xl font-bold text-white mb-2">Screening & Human Warm Transfer</h4>
-          <p class="text-sm text-slate-400 leading-relaxed">Screens out telemarketers and unqualified prospects. When a priority deal is on the line, it dials your personal cell and delivers a 10-second summary before connecting.</p>
+          <p class="text-sm text-slate-400 leading-relaxed">Screens out telemarketers and unqualified prospects. When a priority deal is on the line, it dials your personal cell and delivers a brief summary before connecting.</p>
         </div>
 
         <!-- 7: In-Call SMS & Payment Links -->
@@ -326,212 +335,172 @@
     </div>
   </section>
 
-  <!-- Detailed Use Cases -->
-  <section id="usecases" class="py-24 bg-brand-surface/40 border-y border-brand-border">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="text-center max-w-3xl mx-auto mb-20">
-        <h2 class="text-xs uppercase font-mono tracking-widest text-brand-gold font-bold mb-3">Proven Applications</h2>
-        <h3 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">How Businesses Use Adorise Voice AI</h3>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        
-        <!-- Use Case 1 -->
-        <div class="p-8 rounded-2xl bg-brand-card border border-brand-border">
-          <span class="text-xs font-mono font-bold text-amber-400 uppercase tracking-wider block mb-2">Use Case 01</span>
-          <h4 class="text-2xl font-bold text-white mb-3">Instant Speed-to-Lead Callbacks (< 30s)</h4>
-          <p class="text-sm text-slate-400 leading-relaxed mb-4">When a homeowner or business fills out a quote request on your Facebook Ad, TikTok Ad, or landing page, the Voice Assistant calls their phone within 30 seconds while their intent is at its peak. It qualifies their need and books the sales appointment before they can check your competitors.</p>
-          <div class="text-xs font-mono text-emerald-400">Result: 3x increase in lead-to-booked-call conversion rate.</div>
-        </div>
-
-        <!-- Use Case 2 -->
-        <div class="p-8 rounded-2xl bg-brand-card border border-brand-border">
-          <span class="text-xs font-mono font-bold text-cyan-400 uppercase tracking-wider block mb-2">Use Case 02</span>
-          <h4 class="text-2xl font-bold text-white mb-3">24/7 Inbound Customer Service Rep (CSR)</h4>
-          <p class="text-sm text-slate-400 leading-relaxed mb-4">Acts as your full-time front desk receptionist. Answers questions about operating hours, pricing ranges, warranties, order tracking, and service areas. For emergencies, it collects incident photos via SMS and dispatches the on-call staff.</p>
-          <div class="text-xs font-mono text-cyan-400">Result: Eliminates 100% of missed after-hours calls and weekend voicemails.</div>
-        </div>
-
-        <!-- Use Case 3 -->
-        <div class="p-8 rounded-2xl bg-brand-card border border-brand-border">
-          <span class="text-xs font-mono font-bold text-purple-400 uppercase tracking-wider block mb-2">Use Case 03</span>
-          <h4 class="text-2xl font-bold text-white mb-3">Automated Call Screening & Appointment Booking</h4>
-          <p class="text-sm text-slate-400 leading-relaxed mb-4">Tired of answering calls from tire-kickers with $200 budgets? The assistant asks your 3 mandatory qualification questions before ever offering a calendar slot. Unqualified callers are politely redirected, protecting your valuable sales time.</p>
-          <div class="text-xs font-mono text-purple-400">Result: Sales reps only talk to pre-screened, high-budget buyers.</div>
-        </div>
-
-        <!-- Use Case 4 -->
-        <div class="p-8 rounded-2xl bg-brand-card border border-brand-border">
-          <span class="text-xs font-mono font-bold text-emerald-400 uppercase tracking-wider block mb-2">Use Case 04</span>
-          <h4 class="text-2xl font-bold text-white mb-3">Outbound Reactivation of Stale Leads</h4>
-          <p class="text-sm text-slate-400 leading-relaxed mb-4">Have 500+ old leads sitting in your CRM from the past 6 months? The AI assistant launches an automated outbound phone campaign, greets past prospects, asks if they still need help, and re-books them directly onto your calendar.</p>
-          <div class="text-xs font-mono text-emerald-400">Result: Unlocks tens of thousands in pipeline from dead database leads.</div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Client Testimonials -->
-  <section id="testimonials" class="py-24">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="text-center max-w-3xl mx-auto mb-20">
-        <h2 class="text-xs uppercase font-mono tracking-widest text-brand-gold font-bold mb-3">Founder Results</h2>
-        <h3 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Trusted by Growing High-Ticket Operators</h3>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        
-        <!-- Testimonial 1 -->
-        <div class="p-8 rounded-2xl bg-brand-surface/60 border border-brand-border flex flex-col justify-between">
-          <p class="text-sm text-slate-300 leading-relaxed italic mb-6">
-            "Before Adorise Voice AI, we were losing 4-6 emergency roof replacement leads every weekend to voicemail. In our first month, the AI booked 11 emergency inspections while I was asleep. That translated into over $140,000 in closed roofing contracts."
-          </p>
-          <div class="flex items-center gap-3 pt-4 border-t border-slate-800">
-            <div class="w-10 h-10 rounded-full bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center font-mono">MD</div>
-            <div>
-              <div class="font-bold text-white text-sm">Marcus D.</div>
-              <div class="text-xs text-slate-400">Residential Roofing Contractor (Ohio)</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Testimonial 2 -->
-        <div class="p-8 rounded-2xl bg-brand-surface/60 border border-brand-border flex flex-col justify-between">
-          <p class="text-sm text-slate-300 leading-relaxed italic mb-6">
-            "The under-30-second callback feature is pure gold. When a homeowner fills out our solar form, the phone rings in their hand instantly. Callers are amazed at how fast and professional the assistant sounds. Our demo show-up rate jumped by 42%."
-          </p>
-          <div class="flex items-center gap-3 pt-4 border-t border-slate-800">
-            <div class="w-10 h-10 rounded-full bg-cyan-500/20 text-cyan-400 font-bold flex items-center justify-center font-mono">TK</div>
-            <div>
-              <div class="font-bold text-white text-sm">Tyler K.</div>
-              <div class="text-xs text-slate-400">Clean Energy & Solar Solutions (Indiana)</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Testimonial 3 -->
-        <div class="p-8 rounded-2xl bg-brand-surface/60 border border-brand-border flex flex-col justify-between">
-          <p class="text-sm text-slate-300 leading-relaxed italic mb-6">
-            "We replaced our $4,200/month live answering service with Adorise. The live service used to put patients on hold and take bad notes. Adorise answers on ring one, speaks Spanish and English, and books directly into our GoHighLevel calendar."
-          </p>
-          <div class="flex items-center gap-3 pt-4 border-t border-slate-800">
-            <div class="w-10 h-10 rounded-full bg-emerald-500/20 text-emerald-400 font-bold flex items-center justify-center font-mono">SR</div>
-            <div>
-              <div class="font-bold text-white text-sm">Dr. Sarah R.</div>
-              <div class="text-xs text-slate-400">Private Dental & Orthodontic Clinic</div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- 3 Retainer Pricing Plans -->
-  <section id="pricing" class="py-24 bg-brand-surface/40 border-t border-brand-border">
+  <!-- Pricing Section with 4 Plans & Top-Up Rates -->
+  <section id="pricing" class="py-24">
     <div class="max-w-7xl mx-auto px-6">
       <div class="text-center max-w-3xl mx-auto mb-20">
         <h2 class="text-xs uppercase font-mono tracking-widest text-brand-gold font-bold mb-3">Transparent Investment</h2>
         <h3 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Done-For-You Monthly Service Plans</h3>
-        <p class="mt-4 text-slate-400 text-base">We design, configure, host, train, monitor, and optimize your entire voice infrastructure. Zero tech setup on your end.</p>
+        <p class="mt-4 text-slate-400 text-base">We design, configure, host, train, monitor, and optimize your entire voice infrastructure. Zero technical setup required on your end.</p>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         
-        <!-- Plan 1: Core Voice AI Calling System -->
-        <div class="p-8 sm:p-10 rounded-2xl bg-brand-card border border-brand-border flex flex-col justify-between">
+        <!-- Plan 1: Starter / Solo (NEW) -->
+        <div class="p-8 rounded-2xl bg-brand-card border border-brand-border flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-4">
-              <span class="text-xs font-mono font-bold text-slate-400 uppercase">Plan 01</span>
-              <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">24/7 Phone Answering</span>
+              <span class="text-xs font-mono font-bold text-slate-400 uppercase">Starter / Solo</span>
+              <span class="text-xs font-semibold px-2 py-0.5 rounded bg-slate-800 text-slate-300">Solo Operators</span>
             </div>
-            <h4 class="text-2xl font-bold text-white mb-2">Autonomous Voice Assistant</h4>
-            <div class="flex items-baseline gap-2 mb-4">
-              <span class="text-4xl sm:text-5xl font-extrabold text-white">$997</span>
-              <span class="text-slate-400 text-sm font-medium">/ month</span>
+            <h4 class="text-xl font-bold text-white mb-1">Inbound Phone Receptionist</h4>
+            <div class="flex items-baseline gap-1 mb-4">
+              <span class="text-3xl sm:text-4xl font-extrabold text-white">$497</span>
+              <span class="text-slate-400 text-xs font-medium">/ month</span>
             </div>
-            <p class="text-sm text-slate-400 mb-6 pb-6 border-b border-slate-800">Ideal for businesses needing instant after-hours answering, screening, and calendar booking.</p>
+            <p class="text-xs text-slate-400 mb-6 pb-4 border-b border-slate-800">For solo professionals, realtors, consultants, and contractors needing 24/7 call answering.</p>
             
-            <ul class="space-y-3.5 text-sm text-slate-300 mb-8 font-normal">
-              <li class="flex items-center gap-3"><span class="text-emerald-400 font-bold">✓</span> 500 Calling Minutes Included</li>
-              <li class="flex items-center gap-3"><span class="text-emerald-400 font-bold">✓</span> 24/7 Inbound Phone Answering & Triage</li>
-              <li class="flex items-center gap-3"><span class="text-emerald-400 font-bold">✓</span> Speaks 45 Languages Fluently</li>
-              <li class="flex items-center gap-3"><span class="text-emerald-400 font-bold">✓</span> Live Two-Way Calendar Booking</li>
-              <li class="flex items-center gap-3"><span class="text-emerald-400 font-bold">✓</span> Call Screening & Human Warm Transfer</li>
-              <li class="flex items-center gap-3"><span class="text-emerald-400 font-bold">✓</span> Instant In-Call SMS Link Sending</li>
-              <li class="flex items-center gap-3"><span class="text-emerald-400 font-bold">✓</span> Ongoing Prompt Tuning & Call Monitoring</li>
+            <ul class="space-y-3 text-xs text-slate-300 mb-8 font-normal">
+              <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> <strong>200 Calling Mins</strong> Included</li>
+              <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> 24/7 Inbound Answering (Ring 1)</li>
+              <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> Business FAQs & Pricing Guidance</li>
+              <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> Call Screening & Warm Phone Forward</li>
+              <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> Instant SMS Call Summary to Mobile</li>
+              <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> Speaks 45 Languages Fluently</li>
             </ul>
           </div>
-          <a href="https://ghlbooking.adorisedigital.com/ai-services-page" class="w-full py-3.5 rounded-xl font-bold text-sm text-center border border-slate-700 hover:border-slate-500 text-white hover:bg-slate-800 transition">
-            Book Discovery Demo
+          <a href="https://ghlbooking.adorisedigital.com/ai-services-page" class="w-full py-3 rounded-xl font-bold text-xs text-center border border-slate-700 hover:border-slate-500 text-white hover:bg-slate-800 transition">
+            Book Starter Demo
           </a>
         </div>
 
-        <!-- Plan 2: Voice System + CRM (GHL) Integration -->
-        <div class="p-8 sm:p-10 rounded-2xl bg-gradient-to-b from-brand-card to-brand-surface border-2 border-brand-gold glow-gold relative flex flex-col justify-between">
-          <div class="absolute -top-3.5 right-8 px-3.5 py-1 rounded-full bg-gradient-to-r from-yellow-500 to-amber-600 text-black text-xs font-extrabold tracking-wide uppercase">
+        <!-- Plan 2: Professional Voice Calling System -->
+        <div class="p-8 rounded-2xl bg-brand-card border border-brand-border flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-mono font-bold text-amber-400 uppercase">Professional</span>
+              <span class="text-xs font-semibold px-2 py-0.5 rounded bg-amber-500/20 text-amber-300">Appointment Engine</span>
+            </div>
+            <h4 class="text-xl font-bold text-white mb-1">Voice AI & Calendar Intake</h4>
+            <div class="flex items-baseline gap-1 mb-4">
+              <span class="text-3xl sm:text-4xl font-extrabold text-white">$997</span>
+              <span class="text-slate-400 text-xs font-medium">/ month</span>
+            </div>
+            <p class="text-xs text-slate-400 mb-6 pb-4 border-b border-slate-800">For service businesses needing live two-way calendar booking and emergency call triage.</p>
+            
+            <ul class="space-y-3 text-xs text-slate-300 mb-8 font-normal">
+              <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> <strong>500 Calling Mins</strong> Included</li>
+              <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> Everything in Starter Plan</li>
+              <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> <strong>Live 2-Way Calendar Booking</strong></li>
+              <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> In-Call SMS Booking & Payment Links</li>
+              <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> Advanced After-Hours Emergency Triage</li>
+              <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> Ongoing Prompt Optimization & Audits</li>
+            </ul>
+          </div>
+          <a href="https://ghlbooking.adorisedigital.com/ai-services-page" class="w-full py-3 rounded-xl font-bold text-xs text-center border border-amber-500/40 hover:border-amber-400 text-brand-gold hover:bg-amber-500/10 transition">
+            Book Pro Demo
+          </a>
+        </div>
+
+        <!-- Plan 3: Growth Suite (MOST POPULAR) -->
+        <div class="p-8 rounded-2xl bg-gradient-to-b from-brand-card to-brand-surface border-2 border-brand-gold glow-gold relative flex flex-col justify-between">
+          <div class="absolute -top-3.5 right-6 px-3 py-0.5 rounded-full bg-gradient-to-r from-yellow-500 to-amber-600 text-black text-[10px] font-extrabold tracking-wide uppercase">
             Most Popular
           </div>
           <div>
             <div class="flex items-center justify-between mb-4">
-              <span class="text-xs font-mono font-bold text-brand-gold uppercase">Plan 02</span>
-              <span class="text-xs font-semibold px-2.5 py-1 rounded bg-amber-500/20 text-brand-gold">Voice + CRM Engine</span>
+              <span class="text-xs font-mono font-bold text-brand-gold uppercase">Growth Suite</span>
+              <span class="text-xs font-semibold px-2 py-0.5 rounded bg-amber-500/20 text-brand-gold">Voice + CRM</span>
             </div>
-            <h4 class="text-2xl font-bold text-white mb-2">Voice AI + Full CRM Suite</h4>
-            <div class="flex items-baseline gap-2 mb-4">
-              <span class="text-4xl sm:text-5xl font-extrabold text-white">$1,497</span>
-              <span class="text-slate-400 text-sm font-medium">/ month</span>
+            <h4 class="text-xl font-bold text-white mb-1">Voice AI + Full CRM Suite</h4>
+            <div class="flex items-baseline gap-1 mb-4">
+              <span class="text-3xl sm:text-4xl font-extrabold text-white">$1,497</span>
+              <span class="text-slate-400 text-xs font-medium">/ month</span>
             </div>
-            <p class="text-sm text-slate-400 mb-6 pb-6 border-b border-slate-800">Complete revenue infrastructure: Voice AI paired with GoHighLevel CRM automation.</p>
+            <p class="text-xs text-slate-400 mb-6 pb-4 border-b border-slate-800">Full revenue engine: Voice AI paired with GoHighLevel CRM and automated speed-to-lead.</p>
             
-            <ul class="space-y-3.5 text-sm text-slate-300 mb-8 font-normal">
-              <li class="flex items-center gap-3"><span class="text-brand-gold font-bold">✓</span> 1,200 Calling Minutes Included</li>
-              <li class="flex items-center gap-3"><span class="text-brand-gold font-bold">✓</span> Everything in Core Voice System</li>
-              <li class="flex items-center gap-3"><span class="text-brand-gold font-bold">✓</span> &lt; 30-Second Speed-to-Lead Outbound Callback</li>
-              <li class="flex items-center gap-3"><span class="text-brand-gold font-bold">✓</span> Full GoHighLevel (GHL) Sub-Account & CRM</li>
-              <li class="flex items-center gap-3"><span class="text-brand-gold font-bold">✓</span> Automated SMS & Email Follow-Up Sequences</li>
-              <li class="flex items-center gap-3"><span class="text-brand-gold font-bold">✓</span> Real-Time Deal Stage Progression</li>
-              <li class="flex items-center gap-3"><span class="text-brand-gold font-bold">✓</span> Full Audio Recordings & Transcripts in CRM</li>
+            <ul class="space-y-3 text-xs text-slate-300 mb-8 font-normal">
+              <li class="flex items-center gap-2.5"><span class="text-brand-gold font-bold">✓</span> <strong>1,200 Calling Mins</strong> Included</li>
+              <li class="flex items-center gap-2.5"><span class="text-brand-gold font-bold">✓</span> Everything in Professional Plan</li>
+              <li class="flex items-center gap-2.5"><span class="text-brand-gold font-bold">✓</span> <strong>&lt; 30s Speed-to-Lead Outbound Callback</strong></li>
+              <li class="flex items-center gap-2.5"><span class="text-brand-gold font-bold">✓</span> Full GoHighLevel (GHL) Sub-Account</li>
+              <li class="flex items-center gap-2.5"><span class="text-brand-gold font-bold">✓</span> Multi-Touch SMS & Email Nurture</li>
+              <li class="flex items-center gap-2.5"><span class="text-brand-gold font-bold">✓</span> Real-Time Deal Stage Progression</li>
             </ul>
           </div>
-          <a href="https://ghlbooking.adorisedigital.com/ai-services-page" class="w-full py-3.5 rounded-xl font-bold text-sm text-center bg-gradient-to-r from-yellow-500 to-amber-600 hover:from-yellow-400 hover:to-amber-500 text-black shadow-lg shadow-amber-500/20 transition transform hover:-translate-y-0.5">
-            Claim Voice + CRM Suite
+          <a href="https://ghlbooking.adorisedigital.com/ai-services-page" class="w-full py-3 rounded-xl font-bold text-xs text-center bg-gradient-to-r from-yellow-500 to-amber-600 hover:from-yellow-400 hover:to-amber-500 text-black shadow-lg shadow-amber-500/20 transition transform hover:-translate-y-0.5">
+            Claim Growth Suite
           </a>
         </div>
 
-        <!-- Plan 3: Custom Enterprise Infrastructure -->
-        <div class="p-8 sm:p-10 rounded-2xl bg-brand-card border border-brand-border flex flex-col justify-between">
+        <!-- Plan 4: Custom Enterprise -->
+        <div class="p-8 rounded-2xl bg-brand-card border border-brand-border flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-4">
-              <span class="text-xs font-mono font-bold text-cyan-400 uppercase">Plan 03</span>
-              <span class="text-xs font-semibold px-2.5 py-1 rounded bg-cyan-500/20 text-cyan-300">Custom Architecture</span>
+              <span class="text-xs font-mono font-bold text-cyan-400 uppercase">Enterprise</span>
+              <span class="text-xs font-semibold px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300">Custom Stack</span>
             </div>
-            <h4 class="text-2xl font-bold text-white mb-2">Custom Enterprise Stack</h4>
-            <div class="flex items-baseline gap-2 mb-4">
-              <span class="text-3xl sm:text-4xl font-extrabold text-white">Custom Quote</span>
+            <h4 class="text-xl font-bold text-white mb-1">Custom Architecture</h4>
+            <div class="flex items-baseline gap-1 mb-4">
+              <span class="text-2xl sm:text-3xl font-extrabold text-white">Custom Quote</span>
             </div>
-            <p class="text-sm text-slate-400 mb-6 pb-6 border-b border-slate-800">Designed for established businesses with existing CRMs, high call volumes, or custom ad funnels.</p>
+            <p class="text-xs text-slate-400 mb-6 pb-4 border-b border-slate-800">For multi-location brands, high call volumes, or integrating into your existing CRM & ads.</p>
             
-            <ul class="space-y-3.5 text-sm text-slate-300 mb-8 font-normal">
-              <li class="flex items-center gap-3"><span class="text-cyan-400 font-bold">✓</span> Custom Calling Volume Capacity</li>
-              <li class="flex items-center gap-3"><span class="text-cyan-400 font-bold">✓</span> 24/7 AI Voice Lead Gen & Qualification</li>
-              <li class="flex items-center gap-3"><span class="text-cyan-400 font-bold">✓</span> Social Media Ads & Cold Email Outreach Sync</li>
-              <li class="flex items-center gap-3"><span class="text-cyan-400 font-bold">✓</span> Custom CRM Sync (HubSpot, Salesforce, Pipedrive)</li>
-              <li class="flex items-center gap-3"><span class="text-cyan-400 font-bold">✓</span> Multi-Branch / Multi-Location Routing</li>
-              <li class="flex items-center gap-3"><span class="text-cyan-400 font-bold">✓</span> Dedicated Voice AI Engineer & SLA Guarantee</li>
-              <li class="flex items-center gap-3"><span class="text-cyan-400 font-bold">✓</span> Tailored Architecture Built for Your Stack</li>
+            <ul class="space-y-3 text-xs text-slate-300 mb-8 font-normal">
+              <li class="flex items-center gap-2.5"><span class="text-cyan-400 font-bold">✓</span> Custom Calling Minute Volume</li>
+              <li class="flex items-center gap-2.5"><span class="text-cyan-400 font-bold">✓</span> 24/7 AI Voice Lead Qualification</li>
+              <li class="flex items-center gap-2.5"><span class="text-cyan-400 font-bold">✓</span> Social Ads & Cold Email Outreach Sync</li>
+              <li class="flex items-center gap-2.5"><span class="text-cyan-400 font-bold">✓</span> <strong>Sync with HubSpot, Salesforce, Pipedrive</strong></li>
+              <li class="flex items-center gap-2.5"><span class="text-cyan-400 font-bold">✓</span> Multi-Location Call Routing</li>
+              <li class="flex items-center gap-2.5"><span class="text-cyan-400 font-bold">✓</span> Dedicated Voice AI Engineer & Custom SLA</li>
             </ul>
           </div>
-          <a href="https://ghlbooking.adorisedigital.com/ai-services-page" class="w-full py-3.5 rounded-xl font-bold text-sm text-center border border-cyan-500/60 hover:border-cyan-400 text-cyan-300 hover:bg-cyan-500/10 transition">
-            Request Custom Architecture Quote
+          <a href="https://ghlbooking.adorisedigital.com/ai-services-page" class="w-full py-3 rounded-xl font-bold text-xs text-center border border-cyan-500/60 hover:border-cyan-400 text-cyan-300 hover:bg-cyan-500/10 transition">
+            Request Custom Quote
           </a>
         </div>
 
       </div>
 
-      <div class="text-center mt-12 text-xs font-mono text-slate-400">
-        *One-time $997 DFY Setup covers custom script copywriting, A2P 10DLC compliance verification, and SIP telephony provisioning.
+      <!-- Top-Up Plan Section (NEW) -->
+      <div id="topups" class="mt-16 p-8 sm:p-10 rounded-2xl bg-brand-surface/70 border border-brand-border max-w-4xl mx-auto">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-6 border-b border-slate-800">
+          <div>
+            <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 text-[11px] font-mono font-semibold mb-2">
+              ⚡ TRANSPARENT TOP-UP RATES
+            </div>
+            <h4 class="text-2xl font-bold text-white">Need Additional Calling Minutes?</h4>
+            <p class="text-xs text-slate-400 mt-1">Never worry about dropped calls or service cutoffs. Additional minutes roll over seamlessly.</p>
+          </div>
+          <div class="text-right sm:text-right">
+            <span class="text-xs font-mono text-slate-400 block">Standard Pay-As-You-Go:</span>
+            <span class="text-2xl font-extrabold text-white font-mono">$0.25 <span class="text-xs text-slate-400">/ min</span></span>
+          </div>
+        </div>
+
+        <!-- 3 Discounted Top-Up Bundles -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-6">
+          <div class="p-4 rounded-xl bg-brand-dark/90 border border-slate-800 text-center">
+            <span class="text-xs text-slate-400 font-mono block">Pack 01</span>
+            <div class="text-xl font-extrabold text-white my-1">+250 Minutes</div>
+            <div class="text-sm font-bold text-brand-gold font-mono">$55 <span class="text-[10px] text-slate-400 font-normal">($0.22/min)</span></div>
+          </div>
+          <div class="p-4 rounded-xl bg-brand-dark/90 border border-amber-500/40 text-center relative">
+            <span class="absolute -top-2 right-4 px-2 py-0.5 rounded-full bg-brand-gold text-black text-[9px] font-bold">BEST VALUE</span>
+            <span class="text-xs text-slate-400 font-mono block">Pack 02</span>
+            <div class="text-xl font-extrabold text-white my-1">+500 Minutes</div>
+            <div class="text-sm font-bold text-brand-gold font-mono">$95 <span class="text-[10px] text-slate-400 font-normal">($0.19/min)</span></div>
+          </div>
+          <div class="p-4 rounded-xl bg-brand-dark/90 border border-slate-800 text-center">
+            <span class="text-xs text-slate-400 font-mono block">Pack 03</span>
+            <div class="text-xl font-extrabold text-white my-1">+1,000 Minutes</div>
+            <div class="text-sm font-bold text-brand-gold font-mono">$170 <span class="text-[10px] text-slate-400 font-normal">($0.17/min)</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-12 text-xs font-mono text-slate-500">
+        *One-time DFY Architecture Setup ($497 for Starter, $997 for Pro/Growth) covers custom script copywriting, A2P 10DLC compliance verification, and SIP telephony provisioning.
       </div>
     </div>
   </section>
